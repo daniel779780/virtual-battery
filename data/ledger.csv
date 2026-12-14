@@ -152,3 +152,4 @@ operating_date,commit_timestamp_utc,schedule_source,dam_pnl_usd,rt_settled_pnl_u
 2026-12-09,,,,,,,,,,SKIP,no committed schedule; day passed without a commit
 2026-12-10,,,,,,,,,,SKIP,no committed schedule; day passed without a commit
 2026-12-11,,,,,,,,,,SKIP,no committed schedule; day passed without a commit
+2026-12-12,,,,,,,,,,SKIP,no committed schedule; day passed without a commit
