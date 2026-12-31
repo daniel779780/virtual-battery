@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "energy_mwh": 200,
+    "max_cycles_per_day": 1,
+    "power_mw": 100,
+    "round_trip_efficiency": 0.9,
+    "soc_end_mwh": 0,
+    "soc_start_mwh": 0,
+    "throughput_cost_usd_per_mwh": 0
+  },
+  "expected_dam_pnl_usd": 2455.0,
+  "generated_at_utc": "2026-12-31T01:23:20.138477+00:00",
+  "hours": [
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 14.1,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T06:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 13.94,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T07:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 14.2,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T08:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 15.33,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T09:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 16.17,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T10:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 18.22,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T11:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 17.01,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T12:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 18.05,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T13:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 13.85,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T14:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 9.89,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T15:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 9.2,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T16:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 8.43,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T17:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 22.222,
+      "dam_price_usd_per_mwh": 7.11,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T18:00:00+00:00",
+      "soc_end_mwh": 20.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 7.18,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T19:00:00+00:00",
+      "soc_end_mwh": 20.0
+    },
+    {
+      "charge_mw": 100.0,
+      "dam_price_usd_per_mwh": 7.1,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T20:00:00+00:00",
+      "soc_end_mwh": 110.0
+    },
+    {
+      "charge_mw": 100.0,
+      "dam_price_usd_per_mwh": 6.01,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T21:00:00+00:00",
+      "soc_end_mwh": 200.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 12.42,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2026-12-31T22:00:00+00:00",
+      "soc_end_mwh": 200.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 20.19,
+      "discharge_mw": 100.0,
+      "interval_start_utc": "2026-12-31T23:00:00+00:00",
+      "soc_end_mwh": 100.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 19.05,
+      "discharge_mw": 100.0,
+      "interval_start_utc": "2027-01-01T00:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 16.36,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2027-01-01T01:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 14.9,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2027-01-01T02:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 14.17,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2027-01-01T03:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 12.9,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2027-01-01T04:00:00+00:00",
+      "soc_end_mwh": 0.0
+    },
+    {
+      "charge_mw": 0.0,
+      "dam_price_usd_per_mwh": 11.4,
+      "discharge_mw": 0.0,
+      "interval_start_utc": "2027-01-01T05:00:00+00:00",
+      "soc_end_mwh": 0.0
+    }
+  ],
+  "hub": "HB_NORTH",
+  "operating_date": "2026-12-31",
+  "schedule_source": "lp",
+  "solver_status": "optimal"
+}
