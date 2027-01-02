@@ -172,3 +172,4 @@ operating_date,commit_timestamp_utc,schedule_source,dam_pnl_usd,rt_settled_pnl_u
 2026-12-29,,,,,,,,,,SKIP,no committed schedule; day passed without a commit
 2026-12-30,2026-12-30T01:43:02.764493+00:00,lp,4494.89,2372.75,3213.72,1.3987,44.95,25.22,1.0,SETTLED,
 2026-12-31,2026-12-31T01:23:20.138477+00:00,lp,2455.0,1824.09,2145.86,1.1441,24.55,14.18,1.0,SETTLED,
+2027-01-01,2027-01-01T01:43:19.493307+00:00,lp,2444.34,1766.25,3221.06,0.7589,24.44,16.3,1.0,SETTLED,
